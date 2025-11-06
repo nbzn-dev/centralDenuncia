@@ -1,18 +1,17 @@
-const mysql = require("mysql2");
+import mysql from 'mysql2/promise';
+import dotenv from 'dotenv';
 
-const connection = mysql.createConnection({
-    host: "localhost",
-    user: "root",
-    password: "123456",
-    database: "CanalDenunciasDB"
+dotenv.config();
+
+
+const pool = mysql.createPool({
+  host: localhost,
+  user: root,
+  password: 123456,
+  database:canalDenuncia,
+  waitForConnections: true,
+  connectionLimit: 10,
+  queueLimit: 0
 });
 
-connection.connect((err) => {
-    if (err) {
-        console.error("Erro ao conectar ao banco:", err);
-        return;
-    }
-    console.log("✅ Conectado ao banco de dados!");
-});
-
-module.exports = connection;
+export default pool;
