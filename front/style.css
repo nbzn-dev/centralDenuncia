@@ -1,4 +1,4 @@
-/* Variáveis e Reset Básico */
+/* Variáveis e Reset  */
 :root {
     --primary-blue: #0062ff; /* Cor primária */
     --light-blue: #e6f0ff;
@@ -83,7 +83,7 @@ body {
     position: absolute;
     top: 50%;
     left: 100%;
-    width: 50px; /* Distância entre os steps */
+    width: 50px; 
     height: 2px;
     background-color: #eee;
     transform: translateY(-50%);
@@ -142,7 +142,7 @@ body {
     display: block;
 }
 
-/* Radio Buttons Estilizados (Cards) - PURO CSS */
+/* Radio Buttons  (Cards) */
 .radio-card-group {
     display: flex;
     gap: 15px;
@@ -158,7 +158,7 @@ body {
     display: none; /* Esconde o radio button nativo */
 }
 
-/* Estilo do corpo do card (que é o que o usuário clica e vê a mudança) */
+/* Estilo do corpo do card (que é o que clica e vê a mudança) */
 .radio-card-body {
     border: 1px solid var(--border-color);
     border-radius: 8px;
@@ -166,14 +166,14 @@ body {
     text-align: center;
     transition: all 0.2s;
     background-color: #fff;
-    height: 100%; /* Garante que os cards tenham a mesma altura */
+    height: 100%; /* os cards com a mesma altura */
 }
 
 .radio-card:hover .radio-card-body {
     border-color: #aaa; /* Pequena mudança no hover */
 }
 
-/* ESTILO ATIVO (SEM JS): Quando o input está marcado, muda o estilo do irmão adjacente (.radio-card-body) */
+/*  deixar ativo */
 input[type="radio"]:checked + .radio-card-body {
     border-color: var(--primary-blue);
     background-color: var(--light-blue);
@@ -228,7 +228,7 @@ select {
     color: var(--secondary-text-color);
 }
 
-/* Textarea (Descrição do Ocorrido) */
+/* Descrição do Ocorrido */
 .description-header {
     display: flex;
     justify-content: space-between;
@@ -263,7 +263,7 @@ textarea {
 }
 
 /* Campos da Segunda Imagem (Local, Data, e os novos de Email/Nome/Telefone) */
-/* REGRA ATUALIZADA */
+
 input[type="text"], input[type="datetime-local"], input[type="email"], input[type="tel"] {
     width: 100%;
     padding: 10px 15px;
@@ -305,26 +305,25 @@ input[type="text"], input[type="datetime-local"], input[type="email"], input[typ
     color: var(--secondary-text-color);
 }
 
-/* Input de arquivo real, mas escondido visualmente sobreposto */
 .hidden-file-input {
     position: absolute;
     top: 0;
     left: 0;
     width: 100%;
     height: 100%;
-    opacity: 0; /* Torna-o invisível */
+    opacity: 0; /* Torna invisível */
     cursor: pointer;
 }
 
 
-/* Botão de Envio (Bottom) */
+/* Botão de Envio */
 .btn-submit {
     width: 100%;
     padding: 15px 20px;
     margin-top: 30px;
     border: none;
     border-radius: 8px;
-    background: linear-gradient(to right, #0062ff, #004ac9); /* Gradiente azul forte */
+    background: linear-gradient(to right, #0062ff, #004ac9); 
     color: white;
     font-size: 1.1em;
     font-weight: bold;
@@ -341,30 +340,27 @@ input[type="text"], input[type="datetime-local"], input[type="email"], input[typ
     background: linear-gradient(to right, #004ac9, #003699);
 }
 
-/* Rótulos de Requerido/Opcional (simulando o asterisco no required-field) */
+/* Rótulos de Requerido */
 .required-field::after {
     content: ' *';
     color: var(--primary-blue); /* Cor do asterisco */
 }
 
-/* ---------------------------------------------------
-   CLASSES NOVAS (Usadas pelo JavaScript)
----------------------------------------------------
-*/
+/*CLASSES NOVAS (Usadas pelo JS)*/
 
 /* 1. Classe para esconder campos condicionais */
 .identificacao-campos.hidden {
     display: none;
 }
 
-/* 2. Estilos para a lista de arquivos selecionados */
+/*  Estilos para a lista de arquivos selecionados */
 #file-names-display {
     list-style: none; /* Remove bolinhas da lista */
     padding: 0;
     margin-top: 10px;
     font-size: 0.9em;
     color: #555;
-    text-align: left; /* Alinha o texto à esquerda, mesmo no card */
+    text-align: left; /* Alinha o texto à esquerda mesmo no card */
 }
 
 #file-names-display li {
@@ -376,7 +372,7 @@ input[type="text"], input[type="datetime-local"], input[type="email"], input[typ
 }
 
 
-/* Responsividade Básica (para telas menores) */
+
 @media (max-width: 600px) {
     .radio-card-group {
         flex-direction: column;
